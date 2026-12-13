@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Object Detection System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>Smart Object Detection &amp; Recognition System</h1>
+    <p>Select a feature to continue:</p>
+    <div style="margin-top: 40px;">
+      <a href="{{ url_for('image_detection_page') }}">
+        <button class="button-18" type="button">Detect Objects in Image</button>
+      </a>
+      <br><br>
+      <a href="{{ url_for('webcam_page') }}">
+        <button class="button-18" type="button">Live Webcam Detection</button>
+      </a>
+    </div>
+  </main>
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="{{ url_for('index') }}">Home</a>
+    <a href="{{ url_for('image_detection_page') }}">Image Detection</a>
+    <a href="{{ url_for('webcam_page') }}">Webcam Detection</a>
+  </nav>
+</body>
+</html>

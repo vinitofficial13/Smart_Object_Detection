@@ -1,0 +1,119 @@
+body {
+margin: 0;
+padding: 0;
+font-family: "Segoe UI", Tahoma, sans-serif;
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+height: 100vh;
+color: #fff;
+}
+
+/* Glass container */
+.container {
+max-width: 600px;
+margin: 100px auto;
+padding: 40px;
+text-align: center;
+border-radius: 20px;
+background: rgba(255, 255, 255, 0.08);
+backdrop-filter: blur(15px);
+box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+h1 {
+font-size: 28px;
+margin-bottom: 10px;
+}
+
+/* Subtitle */
+p {
+font-size: 16px;
+opacity: 0.8;
+}
+
+/* Buttons */
+.button-18 {
+background: linear-gradient(135deg, #00c6ff, #0072ff);
+border: none;
+border-radius: 50px;
+color: white;
+font-size: 16px;
+font-weight: 600;
+padding: 12px 25px;
+cursor: pointer;
+transition: all 0.3s ease;
+width: 80%;
+}
+
+/* Hover effect */
+.button-18:hover {
+transform: scale(1.05);
+box-shadow: 0 0 15px rgba(0, 114, 255, 0.6);
+}
+
+/* Image preview */
+img {
+margin-top: 20px;
+border-radius: 10px;
+max-width: 100%;
+box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+/* Navbar */
+.navbar {
+position: fixed;
+bottom: 20px;
+width: 100%;
+text-align: center;
+}
+
+.navbar a {
+color: #00c6ff;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.navbar a:hover {
+color: #fff;
+}
+
+/* File input */
+input[type="file"] {
+margin-top: 20px;
+margin-bottom: 20px;
+color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+.container {
+margin: 40px 20px;
+padding: 25px;
+}
+
+.button-18 {
+width: 100%;
+}
+}
+
+
+/* Form and status messages */
+.error {
+  color: #ffd6d6;
+  background: rgba(180, 30, 30, 0.25);
+  border: 1px solid rgba(255, 150, 150, 0.45);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.object-counts p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+label {
+  display: inline-block;
+  margin-top: 12px;
+}

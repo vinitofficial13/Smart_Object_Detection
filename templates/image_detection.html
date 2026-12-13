@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>Object Detection (Image)</h1>
+    {% if error %}
+      <p role="alert" class="error">{{ error }}</p>
+    {% endif %}
+    <form action="{{ url_for('detect_image') }}" method="post" enctype="multipart/form-data">
+      <label for="image-file">Choose an image (maximum 16 MB)</label><br>
+      <input id="image-file" type="file" name="file"
+             accept=".jpg,.jpeg,.png,.bmp,.gif,.tif,.tiff,.webp" required>
+      <br>
+      <button type="submit" class="button-18">Detect Objects</button>
+    </form>
+    {% if image_path %}
+      <h2>Detection Result</h2>
+      <img src="{{ image_path }}" alt="Image with detected objects">
+    {% endif %}
+    {% if object_counts %}
+      <h2>Detected Objects</h2>
+      <div class="object-counts">
+        {% for obj, count in object_counts.items() %}
+          <p>{{ obj|capitalize }}: {{ count }}</p>
+        {% endfor %}
+      </div>
+    {% elif image_path %}
+      <p>No objects were detected in this image.</p>
+    {% endif %}
+  </main>
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="{{ url_for('index') }}">Home</a>
+    <a href="{{ url_for('webcam_page') }}">Webcam Detection</a>
+  </nav>
+</body>
+</html>

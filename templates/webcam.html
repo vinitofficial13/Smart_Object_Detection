@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webcam Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>Live Object Detection</h1>
+    <p>Allow camera access if your browser asks for permission.</p>
+    <img src="{{ url_for('video_feed') }}" alt="Live webcam object detection stream">
+    <p>If the camera is unavailable, check that it is connected and not being used by another application.</p>
+  </main>
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="{{ url_for('index') }}">Home</a>
+    <a href="{{ url_for('image_detection_page') }}">Image Detection</a>
+  </nav>
+</body>
+</html>
