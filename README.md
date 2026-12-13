@@ -134,9 +134,6 @@ Do not expose Flask's development server directly to the public internet. Use a 
 - Uploaded originals are removed after processing; generated result images remain in `static/results` until manually cleaned.
 - The model file is included in this repository. Review the applicable Ultralytics/model terms before redistribution or commercial use.
 
-## Screenshots
-
-Add genuine screenshots of the running application here when available. No screenshots are included yet.
 
 ## Future improvements
 
@@ -147,4 +144,4 @@ Add genuine screenshots of the running application here when available. No scree
 
 ## Author
 
-Created by **[Your Name]**. Replace this placeholder with your preferred name and profile links before publishing.
+Vinit
